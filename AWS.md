@@ -1,4 +1,4 @@
-We use AWS to host all of our servers. Please contact @Camille Ricketts to get set up with the right credentials. 
+We use AWS to host all of our servers. Please contact [REDACTED] to get set up with the right credentials. 
 
 # Authentication
 
