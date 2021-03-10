@@ -2,8 +2,6 @@ All things engineering: processes, best practices, setup guides, and more!
 
 ## Guides & Processes
 
----
-
 [Getting Started](https://www.notion.so/Getting-Started-31761db1be154a1abf8f819a6eede8ef)
 
 [Engineering Guidelines](https://www.notion.so/Engineering-Guidelines-408fa1afea7e429faa09108782fefb7d)
@@ -18,13 +16,9 @@ All things engineering: processes, best practices, setup guides, and more!
 
 ## Testing
 
----
-
 [How to QA ](https://www.notion.so/How-to-QA-e8d61656920d48de96e18bb99018ac86)
 
 ## Codebase
-
----
 
 [Code Reviews](https://www.notion.so/Code-Reviews-8f02e63293b54a989f638a54a1fdf11b)
 
@@ -35,8 +29,6 @@ All things engineering: processes, best practices, setup guides, and more!
 [Engineering Directory ](https://www.notion.so/40405cf6a2b74fe3a2d523f9754a55c2)
 
 ## Infrastructure
-
----
 
 [AWS](https://www.notion.so/AWS-b0307c40bc904723ada2dfec353e758e)
 
