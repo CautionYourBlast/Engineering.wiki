@@ -4,7 +4,7 @@ All things engineering: processes, best practices, setup guides, and more!
 
 [Getting Started](https://github.com/CautionYourBlast/Engineering/wiki/Getting-Started)
 
-[Engineering Guidelines](#)
+[Engineering Guidelines](https://github.com/CautionYourBlast/Engineering/wiki/Engineering-Guidelines)
 
 [Development Lifecycle](#)
 
