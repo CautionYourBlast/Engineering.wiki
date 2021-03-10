@@ -2,7 +2,7 @@ All things engineering: processes, best practices, setup guides, and more!
 
 ## Guides & Processes
 
-[Getting Started](https://www.notion.so/Getting-Started-31761db1be154a1abf8f819a6eede8ef)
+[Getting Started](/getting-started)
 
 [Engineering Guidelines](https://www.notion.so/Engineering-Guidelines-408fa1afea7e429faa09108782fefb7d)
 
