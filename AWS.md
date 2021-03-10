@@ -1,4 +1,5 @@
-We use AWS to host all of our servers. Please contact [REDACTED] to get set up with the right credentials. 
+We use AWS to host all of our servers.
+Please contact your lead engineer or PM to get more info on which AWS console you need access to.
 
 # Authentication
 
