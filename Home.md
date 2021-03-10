@@ -30,8 +30,8 @@ All things engineering: processes, best practices, setup guides, and more!
 
 ## Infrastructure
 
-[AWS](https://github.com/CautionYourBlast/Engineering/wiki/Infrastructure/AWS)
+[AWS](https://github.com/CautionYourBlast/Engineering/wiki/AWS)
 
-[Redis](https://github.com/CautionYourBlast/Engineering/wiki/Infrastructure/Redis)
+[Redis](https://github.com/CautionYourBlast/Engineering/wiki/Redis)
 
-[CircleCI](https://github.com/CautionYourBlast/Engineering/wiki/Infrastructure/CircleCi)
+[CircleCI](https://github.com/CautionYourBlast/Engineering/wiki/CircleCi)
